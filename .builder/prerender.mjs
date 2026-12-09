@@ -248,6 +248,7 @@ function headHtml(page) {
     ...(page.path === "" ? Object.entries(seo.verify || {}) : []).map(([k, v]) => `<meta name="${esc(k)}" content="${esc(v)}" />`),
     // analytics.umamiId: Umami Cloud visitor stats (cookieless, so no cookie banner). Only counts visits on
     // customDomain, so previews on your own computer aren't recorded.
+    SITE.analytics?.cfBeacon ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='${esc(JSON.stringify({ token: SITE.analytics.cfBeacon }))}'></script>` : "",
     SITE.analytics?.umamiId ? `<script defer src="https://cloud.umami.is/script.js" data-website-id="${esc(SITE.analytics.umamiId)}"${SITE.customDomain ? ` data-domains="${esc(SITE.customDomain)}"` : ""}></script>` : "",
     ...(page.jsonld || []).filter(Boolean).map(data =>
       `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`),
