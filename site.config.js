@@ -168,6 +168,8 @@ window.SITE_CONFIG = {
   // show up under Events.
   analytics: {
     umamiId: "5b55d92f-c523-4951-a3f6-80aaf9e5c3aa",
+    // Cloudflare Web Analytics (free, cookieless): its stats feed the To do app's Analytics tab (the PC reads them).
+    cfBeacon: "d444954f2dba40958e881a773943187f",
   },
 
   // The basket checkout (see checkout/README.md). With this set, product pages get "Add to basket" and a basket in the
