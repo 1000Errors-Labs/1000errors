@@ -7,6 +7,15 @@
   <atom:link href="https://1000errors.uk/pinterest/laser-cut-art.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Sacred Geometry Laser Cut Light Art</title>
+    <link>https://1000errors.uk/lasercut-art/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=seed-of-life-mandala-pink-led</link>
+    <description>A seed of life mandala glowing pink. Sacred geometry light art, laser cut from layered wood and illuminated with LEDs. Designed and made by 1000 Errors in Bristol, UK.</description>
+    <guid isPermaLink="false">seed-of-life-mandala-pink-led</guid>
+    <pubDate>Sat, 12 Dec 2026 21:29:56 GMT</pubDate>
+    <enclosure url="https://1000errors.uk/pinterest/img/seed-of-life-mandala-pink-led.jpg" length="262701" type="image/jpeg" />
+    <media:content url="https://1000errors.uk/pinterest/img/seed-of-life-mandala-pink-led.jpg" medium="image" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Sacred Geometry Laser Cut Light Art</title>
     <link>https://1000errors.uk/lasercut-art/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=seed-of-life-mandala-turquoise-led</link>
     <description>A seed of life mandala glowing turquoise. Sacred geometry light art, laser cut from layered wood and illuminated with LEDs. Designed and made by 1000 Errors in Bristol, UK.</description>
     <guid isPermaLink="false">seed-of-life-mandala-turquoise-led</guid>
@@ -49,15 +58,6 @@
     <pubDate>Sun, 06 Dec 2026 15:10:34 GMT</pubDate>
     <enclosure url="https://1000errors.uk/pinterest/img/triangular-honeycomb-wall-art.jpg" length="192042" type="image/jpeg" />
     <media:content url="https://1000errors.uk/pinterest/img/triangular-honeycomb-wall-art.jpg" medium="image" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Sacred Geometry Laser Cut Light Art</title>
-    <link>https://1000errors.uk/lasercut-art/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=septagram-light-sculpture-close-up</link>
-    <description>Close-up of the Septagram light sculpture. Sacred geometry light art, laser cut from layered wood and illuminated with LEDs. Designed and made by 1000 Errors in Bristol, UK.</description>
-    <guid isPermaLink="false">septagram-light-sculpture-close-up</guid>
-    <pubDate>Sat, 05 Dec 2026 15:09:43 GMT</pubDate>
-    <enclosure url="https://1000errors.uk/pinterest/img/septagram-light-sculpture-close-up.jpg" length="215060" type="image/jpeg" />
-    <media:content url="https://1000errors.uk/pinterest/img/septagram-light-sculpture-close-up.jpg" medium="image" type="image/jpeg" />
   </item>
 </channel>
 </rss>
