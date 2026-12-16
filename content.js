@@ -608,11 +608,8 @@ window.SITE_CONTENT = {
     // From Chaos Comes Order is from the same series, so its video is now on the Shadowplay page.
     "animation/from-chaos-comes-order": { redirect: "/animation/sacred-geometry-shadowplay" },
 
-    "animation/stena-boat-mapping": seriesProject({
-      title: "Stena Boat Mapping", url: vimeo(157117968),
-      text: "Video projection mapping onto a Stena Drillmax boat, following the client's brief to show everyone involved in the company alongside 3D illusionary animations of the boat being built.",
-      types: ["Projection Mapping", "Animation"], order: 14, year: 2016, image: "assets/projects/stena-drillmax-boat-projection-mapping.jpg", back: BACK_TO_ANIMATION,
-    }),
+    // Stena Boat Mapping: video lost (2026-12-16), so the project was removed.
+    "animation/stena-boat-mapping": { redirect: "/projects?type=projection-mapping" },
 
     "animation/halloween-skull-visual-show": seriesProject({
       title: "Halloween Skull Visual Show", url: youtube("4OlrWuYNM6A"),
@@ -696,16 +693,6 @@ window.SITE_CONTENT = {
             <li>Mesh optimisation for game engines</li>
             <li>Standalone virtual reality app creation</li>
           </ul>`,
-        },
-        {
-          type: "videos",
-          title: "More VR work",
-          items: [
-            { title: "Virtual Projection Mapping Preview", url: vimeoPlain(330727186),
-              text: "Freelance work for FunktionCreep: projection mapping content for four interior walls of a hotel that hadn't been built yet. To test it and preview it for the client, I modelled the room, virtually projection mapped the content onto its walls, and rendered a 360° video to view on a tablet or VR headset." },
-            { title: "Immersive VR Art", url: vimeoPlain(207453219),
-              text: "One of many personal experiments in immersive virtual reality art, rendered as a 360° video so it can be shared online and watched on phones and VR headsets without running the real-time scene." },
-          ],
         },
         {
           type: "split",
