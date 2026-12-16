@@ -3037,7 +3037,7 @@
     <g:shipping>
       <g:country>GB</g:country>
       <g:service>Royal Mail Tracked 24</g:service>
-      <g:price>3.90 GBP</g:price>
+      <g:price>5.00 GBP</g:price>
       <g:min_handling_time>8</g:min_handling_time>
       <g:max_handling_time>10</g:max_handling_time>
       <g:min_transit_time>1</g:min_transit_time>
@@ -3062,7 +3062,7 @@
     <g:shipping>
       <g:country>GB</g:country>
       <g:service>Royal Mail Tracked 24</g:service>
-      <g:price>3.90 GBP</g:price>
+      <g:price>5.00 GBP</g:price>
       <g:min_handling_time>8</g:min_handling_time>
       <g:max_handling_time>10</g:max_handling_time>
       <g:min_transit_time>1</g:min_transit_time>
@@ -3087,7 +3087,7 @@
     <g:shipping>
       <g:country>GB</g:country>
       <g:service>Royal Mail Tracked 24</g:service>
-      <g:price>3.90 GBP</g:price>
+      <g:price>5.00 GBP</g:price>
       <g:min_handling_time>8</g:min_handling_time>
       <g:max_handling_time>10</g:max_handling_time>
       <g:min_transit_time>1</g:min_transit_time>
@@ -3112,7 +3112,7 @@
     <g:shipping>
       <g:country>GB</g:country>
       <g:service>Royal Mail Tracked 24</g:service>
-      <g:price>3.90 GBP</g:price>
+      <g:price>5.00 GBP</g:price>
       <g:min_handling_time>8</g:min_handling_time>
       <g:max_handling_time>10</g:max_handling_time>
       <g:min_transit_time>1</g:min_transit_time>
@@ -3137,7 +3137,7 @@
     <g:shipping>
       <g:country>GB</g:country>
       <g:service>Royal Mail Tracked 24</g:service>
-      <g:price>3.90 GBP</g:price>
+      <g:price>5.00 GBP</g:price>
       <g:min_handling_time>8</g:min_handling_time>
       <g:max_handling_time>10</g:max_handling_time>
       <g:min_transit_time>1</g:min_transit_time>
