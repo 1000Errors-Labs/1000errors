@@ -673,7 +673,7 @@ window.SITE_CONTENT = {
 
     "virtual-reality": {
       title: "Virtual Reality",
-      project: { order: 7, types: ["3D & VR"], image: "assets/projects/photoreal-vr-house-unreal-engine.jpg", summary: "A photoreal real-time house simulation, 360° previews and immersive VR art." },
+      project: { order: 7, types: ["3D & VR"], image: "assets/projects/photoreal-vr-house-unreal-engine.jpg", summary: "A photoreal real-time simulation of my house, built in Unreal Engine and explored in virtual reality." },
       blocks: [
         {
           type: "text",
