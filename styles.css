@@ -379,6 +379,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .field-row { grid-template-columns: 1fr; }
 }
 
+.cat-intro { max-width: 68ch; margin-top: 10px; color: var(--muted); }
+.cat-intro p { margin: 0 0 8px; }
+.cat-about { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px 40px; margin: 56px 0 0; padding-top: 32px; border-top: 1px solid var(--border); }
+.cat-about h2 { font-size: 1.05rem; margin: 0 0 8px; }
+.cat-about p { margin: 0 0 10px; color: var(--muted); line-height: 1.6; }
+.cat-about a { color: var(--text); text-decoration: underline; }
 .shop-note { margin: 48px 0 0; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); text-align: center; }
 .shop-note a { color: var(--text); text-decoration: underline; white-space: nowrap; }
 

@@ -50,6 +50,170 @@ window.SITE_CONFIG = {
     "Shoes": ["Men's Shoes", "Canvas Shoes"],
     "Shirts": ["Short Sleeve Button Down Shirt - AOP"],
   },
+  // Words for each category page (OK'd by Olly 2026-12-16): Google description, intro under the heading,
+  // and parts shown under the products. A blank line starts a new paragraph; [label](/link) makes a link.
+  categoryText: {
+    "Hoodies": {
+      "description": "Zip-up hoodies with all-over sacred geometry and psychedelic prints, designed in Bristol. Brushed fleece inside, prints that never crack. Sizes XS–4XL.",
+      "intro": "Zip-up hoodies printed edge to edge with the same geometry as our light sculptures and festival visuals.",
+      "sections": [
+        {
+          "heading": "The range",
+          "text": "Each design starts as a drawing for our light work, then gets reworked to wrap around a body. Every panel is printed, cut and sewn separately so the pattern lines up across the seams."
+        },
+        {
+          "heading": "Fabric and cut",
+          "text": "Cotton-feel outside, brushed fleece inside (20% cotton, 75% polyester, 5% spandex), nylon zip. Standard or microfleece. The print won't peel, flake or crack."
+        },
+        {
+          "heading": "What to wear it to",
+          "text": "The cold hour before sunrise, the walk back to the tent, the long set in the field, or any day that needs something stranger than grey."
+        },
+        {
+          "heading": "Sizing and delivery",
+          "text": "XS to 4XL, with a size chart in cm and inches on each product. Made to order: allow 9–17 working days in the UK. Free UK delivery over £100. Made-to-order clothing can't be returned unless it's faulty.\n\n[Delivery & Returns](/delivery-returns)"
+        }
+      ]
+    },
+    "Leggings": {
+      "description": "Psychedelic and sacred geometry yoga leggings, printed all over. Squat-proof four-way stretch, inner waistband pocket. Sizes XS–XL.",
+      "intro": "Leggings printed with our mandalas and geometric patterns, made to move in.",
+      "sections": [
+        {
+          "heading": "The range",
+          "text": "Patterns from our light sculptures and visuals, from soft rasta tones to sharp black and white."
+        },
+        {
+          "heading": "Fabric and cut",
+          "text": "82% polyester, 18% spandex microfibre. Four-way stretch, squat-proof, flatlock seams, elastic waistband with a small inner pocket."
+        },
+        {
+          "heading": "What to wear it to",
+          "text": "Yoga, dancing until the lights come up, climbing, or the long drive home."
+        },
+        {
+          "heading": "Sizing and care",
+          "text": "XS to XL (size chart on each product). Wash cold, tumble dry low, no bleach, no iron. Made to order: 9–17 working days in the UK.\n\n[Delivery & Returns](/delivery-returns)"
+        }
+      ]
+    },
+    "Shirts": {
+      "description": "Short sleeve button-down shirts with all-over sacred geometry prints: Celtic knots, Platonic solids, alien mazes. Light poplin, regular fit. XS–4XL.",
+      "intro": "Short sleeve shirts for hot days, covered in geometry.",
+      "sections": [
+        {
+          "heading": "The range",
+          "text": "Celtic knots, Platonic solids and maze patterns, each drawn in our studio."
+        },
+        {
+          "heading": "Fabric and cut",
+          "text": "Lightweight 100% polyester poplin with a cotton feel, regular fit, spread collar, button front."
+        },
+        {
+          "heading": "What to wear it to",
+          "text": "Summer festivals, gigs, a wedding with a relaxed dress code, or any day too warm for a hoodie."
+        },
+        {
+          "heading": "Sizing and delivery",
+          "text": "XS to 4XL (chart on each product). Made to order: 9–17 working days in the UK.\n\n[Delivery & Returns](/delivery-returns)"
+        }
+      ]
+    },
+    "Swimwear": {
+      "description": "Halter bikinis with sacred geometry prints. Double-layered stretch fabric, padded top, front buckle. Sizes XS to 5XL.",
+      "intro": "Halter bikinis printed with our sacred geometry patterns.",
+      "sections": [
+        {
+          "heading": "Fabric and cut",
+          "text": "Double-layered 94% polyester, 6% spandex. Padded top with a front buckle, halter tie at the neck and ties at the sides."
+        },
+        {
+          "heading": "What to wear it to",
+          "text": "Festival lakes, beaches, hot tubs and saunas."
+        },
+        {
+          "heading": "Sizing and delivery",
+          "text": "XS to 5XL. Made to order: 9–17 working days in the UK.\n\n[Delivery & Returns](/delivery-returns)"
+        }
+      ]
+    },
+    "Shoes": {
+      "description": "Men's high-top canvas shoes with black and white sacred geometry and mandala prints, designed by 1000 Errors. Sizes EU 38–46.",
+      "intro": "High-top canvas shoes carrying our black and white geometry.",
+      "sections": [
+        {
+          "heading": "What to wear them to",
+          "text": "Festivals, everyday wear, and anywhere plain trainers feel too plain."
+        },
+        {
+          "heading": "Sizing and delivery",
+          "text": "US 6–14 / EU 38–46. Made to order: allow 18–23 working days.\n\n[Delivery & Returns](/delivery-returns)"
+        }
+      ]
+    },
+    "Belts": {
+      "description": "Leather belts laser engraved in Bristol with sacred geometry and psychedelic patterns. Black or brown, sizes 20–48 inches.",
+      "intro": "Leather belts laser engraved with patterns that run all the way round.",
+      "sections": [
+        {
+          "heading": "The range",
+          "text": "Flower of Life, Platonic solids and a cyber serpent. Each pattern changes as it goes round the belt."
+        },
+        {
+          "heading": "Material",
+          "text": "Real leather, laser engraved in our Bristol workshop, so the grain still shows through the pattern."
+        },
+        {
+          "heading": "What to wear it to",
+          "text": "Everyday jeans, festivals, a gift for someone who has everything."
+        },
+        {
+          "heading": "Sizing and delivery",
+          "text": "Small 20–28\", Medium 28–38\", Large 38–48\", in black or brown. Posted in about 2 weeks. 14-day returns.\n\n[Delivery & Returns](/delivery-returns)"
+        }
+      ]
+    },
+    "Accessories": {
+      "description": "Laser engraved leather bracelets and a Flower of Life dog collar, made in our Bristol workshop with sacred geometry designs.",
+      "intro": "Smaller leather pieces, engraved in our Bristol workshop: bracelets, and a collar for the dog.",
+      "sections": [
+        {
+          "heading": "The range",
+          "text": "Bracelets with the Seed of Life, a five-way Celtic mandala and a \"lost language\" script. A Flower of Life dog collar."
+        },
+        {
+          "heading": "Sizing",
+          "text": "Bracelets fit wrists up to 22 cm. The collar comes in XS to XL (necks 20–57 cm)."
+        },
+        {
+          "heading": "Delivery",
+          "text": "Posted in about 2 weeks. 14-day returns.\n\n[Delivery & Returns](/delivery-returns)"
+        }
+      ]
+    },
+    "Woodwork Art": {
+      "description": "Light sculptures laser cut from birch plywood with colour-changing LEDs, hand finished in Bristol. Sacred geometry wall art from 30 to 80 cm.",
+      "intro": "Layered sacred geometry, laser cut from birch plywood and lit from within. These are the pieces our clothing designs come from.",
+      "sections": [
+        {
+          "heading": "The range",
+          "text": "Wall mandalas, a lotus lamp and tree ornaments, each designed with exact geometry."
+        },
+        {
+          "heading": "Materials",
+          "text": "Quality birch plywood, never MDF. Hand finished and assembled in our Bristol workshop. Most have colour-changing LED lighting."
+        },
+        {
+          "heading": "Where it goes",
+          "text": "A living room wall, above a bed, a chill-out space, or a yoga studio."
+        },
+        {
+          "heading": "Sizes and delivery",
+          "text": "30 to 80 cm across. Posted in about a week. Free UK delivery over £100 and on all pieces 45 cm and up. 14-day returns, and a 12-month guarantee on the LEDs.\n\n[Delivery & Returns](/delivery-returns)"
+        }
+      ]
+    }
+  },
   // Shown at the end of the "All" shop listing, in this order (product handles from catalog/products.json).
   shopLast: [
     "sacred-patterns-black-white-halter-bikini",

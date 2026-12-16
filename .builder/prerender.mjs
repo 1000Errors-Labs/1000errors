@@ -425,7 +425,7 @@ function listingPage(products, categories, category) {
     path: pagePath,
     title: pageTitle(category ? category.name : "Shop"),
     shareTitle: category ? `${category.name} | ${SITE.name}` : `Shop | ${SITE.name}`,
-    description: clip(category ? `${category.name} from ${SITE.name}: ${names}.` : `Shop ${SITE.name}: ${names}.`),
+    description: clip(category ? R.categoryText(category)?.description || `${category.name} from ${SITE.name}: ${names}.` : `Shop ${SITE.name}: ${names}.`),
     image: (inCategory.find(p => p.featuredImage?.own) || inCategory.find(p => p.featuredImage))?.featuredImage.url,
     main: R.listingHtml(products, categories, category),
     jsonld: [breadcrumbs([[SITE.name, "/"], ["Shop", "/shop"], ...(category ? [[category.name, "/" + pagePath]] : [])])],

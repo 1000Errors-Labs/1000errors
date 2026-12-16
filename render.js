@@ -200,12 +200,29 @@ function createRender({ site = {}, base = "/", delivery = null } = {}) {
     return [...products.filter(p => !last.includes(p.handle)), ...last.map(h => products.find(p => p.handle === h)).filter(Boolean)];
   }
 
+  // Optional words for a category page (categoryText in site.config.js, keyed by category name):
+  //   { description: "meta description", intro: "short line under the heading",
+  //     sections: [{ heading: "Fabric and cut", text: "…" }, …] }   shown under the products.
+  // Text is plain; a blank line starts a new paragraph and [label](/link) makes a link.
+  const categoryText = category => site.categoryText?.[category.name] || null;
+  const richText = text => String(text || "").split(/\n\s*\n/).map(para =>
+    `<p>${esc(para.trim()).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, href) => `<a ${linkAttrs(href.replace(/&amp;/g, "&"))}>${label}</a>`)}</p>`).join("");
+  function categoryAboutHtml(category) {
+    const t = categoryText(category);
+    if (!t?.sections?.length) return "";
+    return `<section class="cat-about">${t.sections.map(s => `
+      <div class="cat-about-part">${s.heading ? `<h2>${esc(s.heading)}</h2>` : ""}${richText(s.text)}</div>`).join("")}
+    </section>`;
+  }
+
   function listingHtml(products, categories, category, { isHome = false } = {}) {
     if (category) {
+      const t = categoryText(category);
       return `
-        <section class="page-head"><h1>${esc(category.name)}</h1></section>
+        <section class="page-head"><h1>${esc(category.name)}</h1>${t?.intro ? `<div class="cat-intro">${richText(t.intro)}</div>` : ""}</section>
         ${categoryBar(categories, category.slug)}
         ${renderGrid(productsIn(products, category))}
+        ${categoryAboutHtml(category)}
         ${shopNote()}`;
     }
     const hero = site.hero || {};
@@ -427,7 +444,7 @@ function createRender({ site = {}, base = "/", delivery = null } = {}) {
 
   return {
     esc, money, slugify, cleanTypeName, img, link, isExternal, linkAttrs,
-    buildCategories, productsIn, categoryOf, menuItems, navHtml,
+    buildCategories, productsIn, categoryOf, categoryText, menuItems, navHtml,
     productCard, renderGrid, categoryBar, listingHtml, firstVariant, priceHtml, deliveryLineHtml, matches, selectedOf, productHtml,
     pageBlocks, builtInPages, pageWrap, footerHtml,
   };
