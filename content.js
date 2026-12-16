@@ -783,7 +783,7 @@ window.SITE_CONTENT = {
 
     // Interactive art projects.
     "interactive-art/kinect-3d-geometry-and-sound": seriesProject({
-      title: "Kinect Controlling 3D Geometry and Sound", url: vimeoPlain(35310732),
+      title: "Kinect Controlling 3D Geometry and Sound", url: youtube("hJCMHHZf-5k"),
       text: "My right hand moves the cube through 3D space. My left hand sets how fast it spins and sweeps the synth's filter, and changes its colour. My head's position controls a feedback effect and the pitch of the sound. Built with Synapse for Kinect, Max for Live and Ableton Live, routing the same MIDI signals into VDMX and a Quartz Composer patch. Thanks to Ryan Challinor for the original Synapse software.",
       types: ["Interactive"], order: 18, year: 2012, image: "assets/projects/kinect-interactive-visuals-demo.jpg", back: BACK_TO_INTERACTIVE,
     }),

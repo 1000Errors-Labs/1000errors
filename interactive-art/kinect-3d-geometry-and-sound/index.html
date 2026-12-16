@@ -48,8 +48,12 @@
     
     
     <div class="video-frame">
-      <iframe src="https://player.vimeo.com/video/35310732" title="Video" loading="lazy"
-        allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+      <button type="button" class="video-cover" data-src="https://www.youtube-nocookie.com/embed/hJCMHHZf-5k" data-title="Video" aria-label="Play video">
+        <img loading="lazy" src="https://i.ytimg.com/vi/hJCMHHZf-5k/maxresdefault.jpg" alt=""
+          onload="if(this.naturalWidth<200)this.src=this.src.replace('maxresdefault','hqdefault')"
+          onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')">
+        <span class="video-play" aria-hidden="true"></span>
+      </button>
     </div>
     </section><section class="block block-buttons">
     <div class="buttons ">
