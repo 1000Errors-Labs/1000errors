@@ -683,7 +683,7 @@ window.SITE_CONTENT = {
           title: "Virtual Reality",
           html: `<p>A photoreal simulation of the interior of my house, running in real time as an interactive VR experience in Unreal Engine 4.</p>`,
         },
-        { type: "video", url: vimeo(116145076) },
+        { type: "video", url: youtube("05Z007FBnZs") },
         {
           type: "split",
           image: "assets/projects/vr-house-simulation-room.jpg",
