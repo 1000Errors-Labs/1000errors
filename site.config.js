@@ -318,6 +318,7 @@ window.SITE_CONFIG = {
   // and image come from content.js and the product catalogue; these fill the gaps.
   seo: {
     homeTitle: "1000 Errors | LED light installations & laser cut art, Bristol UK",
+    alternateName: ["Thousand Errors", "Olly Balsom"], // other names people search for (schema only, not shown)
     owner: "Olly Balsom",                            // shown to Google as the person behind the site and its projects
     ownerJobTitle: "Light installation artist, VJ and stage designer",
     location: { town: "Bristol", country: "GB" },    // town and country only, no street address

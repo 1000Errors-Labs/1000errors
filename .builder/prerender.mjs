@@ -192,6 +192,7 @@ const owner = seo.owner ? {
 const organization = () => ({
   "@type": "Organization",
   name: SITE.name,
+  ...(seo.alternateName?.length ? { alternateName: seo.alternateName } : {}),
   ...(SITE.description ? { description: SITE.description } : {}),
   ...(origin ? { url: absolute("/") } : {}),
   ...(seo.logo ? { logo: absolute(seo.logo) } : {}),
