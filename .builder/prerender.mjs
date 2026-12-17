@@ -260,17 +260,18 @@ function headHtml(page) {
 
 // products.xml: a product feed for Google Merchant Center (free Shopping listings) and Pinterest catalogues.
 // One item per variant; variants of the same product share an item_group_id.
-function productFeed(products) {
+// `swap` can change each image address (pinterest/catalog.xml uses the pin JPGs, as Pinterest may refuse WebP).
+function productFeed(products, swap = u => u) {
   const x = s => R.esc(String(s ?? ""));
   const items = products.flatMap(p => {
     const variants = p.variants.nodes;
-    const images = p.images.nodes.map(i => absolute(i.url)).filter(Boolean);
+    const images = p.images.nodes.map(i => absolute(i.url)).filter(Boolean).map(swap).filter(Boolean);
     const description = text(p.descriptionHtml).slice(0, 5000) || p.title;
     const link = absolute(`/p/${p.handle}`);
     return variants.filter(v => v.price).map(v => {
       const opt = re => v.selectedOptions.find(o => re.test(o.name.trim()))?.value;
       const extra = v.title !== "Default Title" ? ` - ${v.title}` : "";
-      const image = (v.image && absolute(v.image.url)) || images[0];
+      const image = (v.image && swap(absolute(v.image.url))) || images[0];
       return `  <item>
     <g:id>${x(v.sku || v.id.replace("/", "-"))}</g:id>
     <g:title>${x((p.seo?.title || p.title).slice(0, 150 - extra.length) + extra)}</g:title>
@@ -559,6 +560,18 @@ async function main() {
     if (ours("sitemap.xml")) write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.join("\n")}\n</urlset>\n`);
     if (ours("robots.txt")) write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${absolute("/sitemap.xml")}\n`);
     if (products.length && ours("products.xml")) write("products.xml", productFeed(products));
+    // pinterest/catalog.xml: the same feed for the Pinterest product catalogue, with each photo swapped for its
+    // 1000x1500 JPG pin image from `npm run pinterest` (pinterest/img/<folder>-<n>.jpg). Photos without one are left out.
+    const pinImg = path.join(dir, "pinterest", "img");
+    if (products.length && fs.existsSync(pinImg) && ours("pinterest/catalog.xml")) {
+      const toPin = u => {
+        const m = /\/([^/]+)\/[^/]*?-(\d+)-1600\.webp$/.exec(u || "");
+        return m && fs.existsSync(path.join(pinImg, `${m[1]}-${m[2]}.jpg`)) ? absolute(`/pinterest/img/${m[1]}-${m[2]}.jpg`) : null;
+      };
+      const feed = productFeed(products, toPin)
+        .replace(/  <item>[\s\S]*?<\/item>\n?/g, item => item.includes("<g:image_link>") ? item : "");
+      write("pinterest/catalog.xml", feed);
+    }
   } else {
     console.warn("  ! No web address yet (set customDomain or siteUrl in site.config.js, or publish to GitHub),");
     console.warn("    so share links, canonical tags and sitemap.xml are left out for now.");

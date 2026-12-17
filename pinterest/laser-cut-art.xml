@@ -6,13 +6,22 @@
   <description>Laser Cut Art &amp; Light Sculptures by 1000 Errors.</description>
   <atom:link href="https://1000errors.uk/pinterest/laser-cut-art.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title>Layered Laser Cut Beetle Art</title>
+    <link>https://1000errors.uk/blog/layered-beetles/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=beetle-laser-cut-card-silhouette-r1</link>
+    <description>Building an app to add three-dimensional depth to beetle paintings with stacked, laser cut layers of card. Designed and made by 1000 Errors in Bristol, UK.</description>
+    <guid isPermaLink="false">beetle-laser-cut-card-silhouette-r1</guid>
+    <pubDate>Thu, 17 Dec 2026 10:03:10 GMT</pubDate>
+    <enclosure url="https://1000errors.uk/pinterest/img/beetle-laser-cut-card-silhouette.jpg" length="82916" type="image/jpeg" />
+    <media:content url="https://1000errors.uk/pinterest/img/beetle-laser-cut-card-silhouette.jpg" medium="image" type="image/jpeg" />
+  </item>
+  <item>
     <title>Sacred Geometry Laser Cut Light Art</title>
-    <link>https://1000errors.uk/lasercut-art/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=olly-balsom-hexstatic-illuminated-wall-art-r1</link>
-    <description>Sacred geometry light art, laser cut from layered wood and illuminated with LEDs. Designed and made by 1000 Errors in Bristol, UK.</description>
-    <guid isPermaLink="false">olly-balsom-hexstatic-illuminated-wall-art-r1</guid>
-    <pubDate>Wed, 16 Dec 2026 01:51:50 GMT</pubDate>
-    <enclosure url="https://1000errors.uk/pinterest/img/olly-balsom-hexstatic-illuminated-wall-art.jpg" length="150341" type="image/jpeg" />
-    <media:content url="https://1000errors.uk/pinterest/img/olly-balsom-hexstatic-illuminated-wall-art.jpg" medium="image" type="image/jpeg" />
+    <link>https://1000errors.uk/lasercut-art/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=layered-hexagon-pattern-wood-detail</link>
+    <description>Close-up of a layered hexagon pattern in laser cut wood. Sacred geometry light art, laser cut from layered wood and illuminated with LEDs. Designed and made by 1000 Errors in Bristol, UK.</description>
+    <guid isPermaLink="false">layered-hexagon-pattern-wood-detail</guid>
+    <pubDate>Thu, 17 Dec 2026 10:03:10 GMT</pubDate>
+    <enclosure url="https://1000errors.uk/pinterest/img/layered-hexagon-pattern-wood-detail.jpg" length="167038" type="image/jpeg" />
+    <media:content url="https://1000errors.uk/pinterest/img/layered-hexagon-pattern-wood-detail.jpg" medium="image" type="image/jpeg" />
   </item>
   <item>
     <title>Sacred Geometry Laser Cut Light Art</title>
@@ -49,24 +58,6 @@
     <pubDate>Sat, 12 Dec 2026 21:29:56 GMT</pubDate>
     <enclosure url="https://1000errors.uk/pinterest/img/seed-of-life-mandala-pink-led.jpg" length="262701" type="image/jpeg" />
     <media:content url="https://1000errors.uk/pinterest/img/seed-of-life-mandala-pink-led.jpg" medium="image" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Sacred Geometry Laser Cut Light Art</title>
-    <link>https://1000errors.uk/lasercut-art/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=seed-of-life-mandala-turquoise-led</link>
-    <description>A seed of life mandala glowing turquoise. Sacred geometry light art, laser cut from layered wood and illuminated with LEDs. Designed and made by 1000 Errors in Bristol, UK.</description>
-    <guid isPermaLink="false">seed-of-life-mandala-turquoise-led</guid>
-    <pubDate>Fri, 11 Dec 2026 22:48:50 GMT</pubDate>
-    <enclosure url="https://1000errors.uk/pinterest/img/seed-of-life-mandala-turquoise-led.jpg" length="219243" type="image/jpeg" />
-    <media:content url="https://1000errors.uk/pinterest/img/seed-of-life-mandala-turquoise-led.jpg" medium="image" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Sacred Geometry Laser Cut Light Art</title>
-    <link>https://1000errors.uk/lasercut-art/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=laser-cut-pyramid-lamp-lit</link>
-    <description>The laser cut pyramid lamp lit from inside. Sacred geometry light art, laser cut from layered wood and illuminated with LEDs. Designed and made by 1000 Errors in Bristol, UK.</description>
-    <guid isPermaLink="false">laser-cut-pyramid-lamp-lit</guid>
-    <pubDate>Thu, 10 Dec 2026 21:55:19 GMT</pubDate>
-    <enclosure url="https://1000errors.uk/pinterest/img/laser-cut-pyramid-lamp-lit.jpg" length="121099" type="image/jpeg" />
-    <media:content url="https://1000errors.uk/pinterest/img/laser-cut-pyramid-lamp-lit.jpg" medium="image" type="image/jpeg" />
   </item>
 </channel>
 </rss>
