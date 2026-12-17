@@ -530,7 +530,7 @@
       try {
         const res = await fetch(endpoint, {
           method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ site: location.origin + BASE, items, region: regionId, back: location.href, embedded }),
+          body: JSON.stringify({ site: location.origin + BASE, items, region: regionId, back: location.href, embedded, code: code() || undefined }),
         });
         const data = await res.json().catch(() => ({}));
         if (res.ok && (data.url || data.clientSecret)) return data;
@@ -540,11 +540,15 @@
           lines = lines.filter(l => l.qty > 0);
           save();
         }
-        return { error: data.error || "The checkout couldn't be opened. Please try again in a minute." };
+        return { error: data.error || "The checkout couldn't be opened. Please try again in a minute.", code: !!data.code };
       } catch {
         return { error: "Couldn't reach the checkout. Please check your connection and try again." };
       }
     }
+
+    // A share-a-photo code typed on the /checkout page (see scripts/share-code.mjs), kept for this visit.
+    const code = () => { try { return sessionStorage.getItem("shareCode") || ""; } catch { return ""; } };
+    const setCode = c => { try { c ? sessionStorage.setItem("shareCode", c) : sessionStorage.removeItem("shareCode"); } catch {} };
 
     // Pays for these lines (the whole basket, or one item from "Buy now"). With a Stripe publishable key in
     // site.config.js the payment form opens on this site's /checkout page; without one, on Stripe's own page.
@@ -601,7 +605,7 @@
       });
     }
 
-    return { on, embedded, add, open, close, checkout, session, pending, init, region, setRegion, quote, blockedMessage, DELIVERY };
+    return { on, embedded, add, open, close, checkout, session, pending, init, region, setRegion, quote, blockedMessage, DELIVERY, code, setCode };
   })();
 
   // ---------- checkout page ----------
@@ -640,6 +644,14 @@
         ${Basket.DELIVERY?.regions.length > 1 ? `<div class="checkout-region" role="group" aria-label="Delivering to"><span class="muted small">Delivering to</span>
           ${Basket.DELIVERY.regions.map(r => `<button type="button" class="pill${r.id === Basket.region() ? " active" : ""}" data-region="${esc(r.id)}">${esc(r.label)}</button>`).join("")}
         </div>` : ""}
+        <form class="checkout-code" id="checkoutCode">
+          ${Basket.code()
+            ? `<p class="small">Code <strong>${esc(Basket.code())}</strong> added: the discount shows in the payment form below. <button type="button" class="link-button" data-act="remove">Remove</button></p>`
+            : `<label class="small" for="shareCode">Got a code from the card in your parcel?</label>
+               <div class="checkout-code-row"><input id="shareCode" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="PHOTO-…" maxlength="40">
+               <button class="button" type="submit">Apply</button></div>`}
+          <p class="checkout-code-error small" role="status" hidden></p>
+        </form>
         <div id="checkoutForm" class="checkout-form"><p class="muted loading">Loading the secure payment form…</p></div>
         <p class="muted small checkout-note">Payments are handled securely by Stripe. Your card details never reach this website.</p>
       </section>`;
@@ -654,12 +666,28 @@
       Basket.setRegion(b.dataset.region);
       showCheckout();
     }));
+    const codeForm = $("checkoutCode");
+    codeForm.addEventListener("submit", e => {
+      e.preventDefault();
+      const c = codeForm.code.value.trim().toUpperCase();
+      if (!c) return;
+      Basket.setCode(c);
+      showCheckout();
+    });
+    codeForm.querySelector("[data-act=remove]")?.addEventListener("click", () => { Basket.setCode(""); showCheckout(); });
     const q = Basket.quote(items);
     if (q?.blocked) return fail(Basket.blockedMessage(q.blocked) + " Please choose another delivery area, or remove it from your basket.", false);
     let Stripe;
     try { Stripe = await loadStripe(); } catch { return fail("The payment form couldn't load. Please check your connection and try again."); }
     const data = await Basket.session(items, true);
     if (currentPath() !== "checkout" || !$("checkoutForm")) return; // moved on while it loaded
+    if (data.code) { // the code didn't work: say why, and show the form without it
+      Basket.setCode("");
+      await showCheckout();
+      const err = mainEl.querySelector(".checkout-code-error");
+      if (err) { err.textContent = data.error; err.hidden = false; }
+      return;
+    }
     if (!data.clientSecret) return fail(data.error);
     closeCheckout();
     const local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname); // the preview uses Stripe's test mode
