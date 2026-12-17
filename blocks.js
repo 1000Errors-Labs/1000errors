@@ -300,6 +300,10 @@ const Blocks = (() => {
       const url = key ? "https://api.web3forms.com/submit" : `https://formsubmit.co/ajax/${encodeURIComponent(email)}`;
       const body = key ? { access_key: key, subject, from_name: ctx.site.name, ...data } : { _subject: subject, ...data };
       status.textContent = "Sending…";
+      // Also a card in the To do app + a Telegram ping (enquiryUrl in site.config.js). Sent alongside the email; if it
+      // fails the email still goes.
+      if (ctx.site.enquiryUrl) fetch(ctx.site.enquiryUrl, { method: "POST", mode: "no-cors", keepalive: true,
+        headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ action: "enquiry", site: "1000errors", ...data }) }).catch(() => {});
       try {
         const res = await fetch(url, {
           method: "POST",
