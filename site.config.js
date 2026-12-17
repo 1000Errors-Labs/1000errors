@@ -249,6 +249,9 @@ window.SITE_CONFIG = {
   // Web3Forms access key (made for contact@1000errors.uk). When set, the form sends through Web3Forms instead of
   // FormSubmit (much faster). Leave "" to use FormSubmit.
   web3formsKey: "c5570ab1-2a7e-4fce-8415-0fdc6476c046",
+  // Each contact form message also becomes a card in the To do app + a Telegram ping (Plan sync, action 'enquiry').
+  // It can only add enquiry cards, so it's fine to be public. Leave "" to turn it off.
+  enquiryUrl: "https://script.google.com/macros/s/AKfycbwSk7qD1vqN3v5B93T3t7A3KAvbtX7aVWiafB6Gr_9iZci6diwaUpyzXEv3_bysRVkoNQ/exec",
 
   // A line at the bottom of the shop and category pages.
   shopNote: {
