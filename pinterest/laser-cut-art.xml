@@ -6,6 +6,24 @@
   <description>Laser Cut Art &amp; Light Sculptures by 1000 Errors.</description>
   <atom:link href="https://1000errors.uk/pinterest/laser-cut-art.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title>Laser Cut Eurorack Case Design</title>
+    <link>https://1000errors.uk/blog/eurorack-case-designer/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=eurorack-case-designer-tall-case-3d-r1</link>
+    <description>A standalone, parametric app for designing curved Eurorack cases for modular synthesizers, with native exports for CNC and laser cutting. Designed and made by 1000 Errors in Bristol, UK.</description>
+    <guid isPermaLink="false">eurorack-case-designer-tall-case-3d-r1</guid>
+    <pubDate>Fri, 18 Dec 2026 11:56:29 GMT</pubDate>
+    <enclosure url="https://1000errors.uk/pinterest/img/eurorack-case-designer-tall-case-3d.jpg" length="44973" type="image/jpeg" />
+    <media:content url="https://1000errors.uk/pinterest/img/eurorack-case-designer-tall-case-3d.jpg" medium="image" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Squircles: 3D Printed Shadow Lamp Design</title>
+    <link>https://1000errors.uk/blog/shadow-lamp-designer/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=squircles-blender-addon-room-shadows-r1</link>
+    <description>Squircles, a standalone app for designing 3D printed lamps that cast patterned shadows, which began as a Blender add-on. Designed and made by 1000 Errors in Bristol, UK.</description>
+    <guid isPermaLink="false">squircles-blender-addon-room-shadows-r1</guid>
+    <pubDate>Fri, 18 Dec 2026 11:56:29 GMT</pubDate>
+    <enclosure url="https://1000errors.uk/pinterest/img/squircles-blender-addon-room-shadows.jpg" length="75443" type="image/jpeg" />
+    <media:content url="https://1000errors.uk/pinterest/img/squircles-blender-addon-room-shadows.jpg" medium="image" type="image/jpeg" />
+  </item>
+  <item>
     <title>Layered Laser Cut Beetle Art</title>
     <link>https://1000errors.uk/blog/layered-beetles/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=beetle-laser-cut-card-silhouette-r1</link>
     <description>Building an app to add three-dimensional depth to beetle paintings with stacked, laser cut layers of card. Designed and made by 1000 Errors in Bristol, UK.</description>
@@ -49,15 +67,6 @@
     <pubDate>Sun, 13 Dec 2026 20:51:27 GMT</pubDate>
     <enclosure url="https://1000errors.uk/pinterest/img/olly-balsom-illuminated-mandala-wall-art.jpg" length="152193" type="image/jpeg" />
     <media:content url="https://1000errors.uk/pinterest/img/olly-balsom-illuminated-mandala-wall-art.jpg" medium="image" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Sacred Geometry Laser Cut Light Art</title>
-    <link>https://1000errors.uk/lasercut-art/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=seed-of-life-mandala-pink-led</link>
-    <description>A seed of life mandala glowing pink. Sacred geometry light art, laser cut from layered wood and illuminated with LEDs. Designed and made by 1000 Errors in Bristol, UK.</description>
-    <guid isPermaLink="false">seed-of-life-mandala-pink-led</guid>
-    <pubDate>Sat, 12 Dec 2026 21:29:56 GMT</pubDate>
-    <enclosure url="https://1000errors.uk/pinterest/img/seed-of-life-mandala-pink-led.jpg" length="262701" type="image/jpeg" />
-    <media:content url="https://1000errors.uk/pinterest/img/seed-of-life-mandala-pink-led.jpg" medium="image" type="image/jpeg" />
   </item>
 </channel>
 </rss>
