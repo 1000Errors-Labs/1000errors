@@ -19,6 +19,12 @@ const BESPOKE_VISUALS = {
     and artists, including custom visual shows for Shpongle. Based in Bristol, UK, and available worldwide.</p>
     <p><a href="/commissions">Commissions and hire →</a></p>`,
 };
+// The wedding archway and room divider live on my other website. Their cards here link there.
+// Never name that site on 1000 Errors (so searching for it doesn't bring up 1000 Errors).
+const OTHER_SITE = {
+  site: "my other website",
+  siteNote: "That's where my wedding décor and interior installations live now.",
+};
 const FORMATS = "Includes DXV3, HAP and QuickTime versions of all videos";
 
 // One VJ pack page. Most packs share the same layout.
@@ -232,9 +238,10 @@ window.SITE_CONTENT = {
           items: [
             { title: "Club & venue installations", text: "Bespoke LED light installations and illuminated sculptures for clubs, bars and venues", href: "/lasercut-art", image: "assets/lasercut/olly-balsom-hexstatic-illuminated-wall-art.jpg", imageAlt: "Illuminated laser cut hexagon wall art" },
             { title: "Festival & stage design", text: "Festival installations, stage design and DJ booth decor", href: "/light-installations", image: "assets/flower-garden/colour-changing-led-flower-mandalas.jpg", imageAlt: "Colour-changing LED flower mandalas at a festival" },
-            { title: "Wall art & room dividers", text: "Laser cut sacred geometry wall art, room dividers and lighting for homes and businesses", href: "/contact", image: "assets/room-divider/room-divider-stained-glass-colours.jpg", imageAlt: "Laser cut room divider with stained glass colours" },
+            { title: "Wall art & room dividers", text: "Laser cut sacred geometry wall art, room dividers and lighting for homes and businesses", href: "https://parabolicarts.uk/architectural-room-divider-installation", image: "assets/room-divider/room-divider-stained-glass-colours.jpg", imageAlt: "Laser cut room divider with stained glass colours" },
+            { title: "Wedding archways & event decor", text: "Illuminated archways and decor for weddings and events", href: "https://parabolicarts.uk/geometric-archway", image: "assets/archway/illuminated-wedding-archway-candles.jpg", imageAlt: "Illuminated laser cut wedding archway with candles" },
             { title: "Visuals & projection mapping", text: "Bespoke visual shows, VJ content and projection mapping", href: "/projects?type=projection-mapping", image: "assets/projects/shpongletron-dj-booth-visuals.jpg", imageAlt: "Projection mapped visuals on the Shpongletron DJ booth" },
-            { title: "Laser cutting & engraving", text: "Layered wooden logos and signs, photo engraving, names and personalised pieces", href: "/contact", image: "assets/lasercut/laser-cutter-cutting-plywood-spiral-pieces-tile.jpg", imageAlt: "Industrial laser cutter cutting spiral pieces from a sheet of plywood" },
+            { title: "Laser cutting & engraving", text: "Layered wooden logos and signs, photo engraving, names and personalised pieces", href: "https://parabolicarts.uk/laser-cutting-engraving", image: "assets/lasercut/laser-cutter-cutting-plywood-spiral-pieces-tile.jpg", imageAlt: "Industrial laser cutter cutting spiral pieces from a sheet of plywood" },
           ],
         },
         {
@@ -256,6 +263,7 @@ window.SITE_CONTENT = {
           html: `<p>Pieces are designed from the start to pack down into flight cases, so they can be shipped or flown to festivals
             and venues anywhere in the world and assembled on site.</p>
             <p>My 9ft wedding archway packed into a single suitcase and was checked in as luggage on a plane.</p>`,
+          buttons: [{ label: "See the archway", href: "https://parabolicarts.uk/geometric-archway", style: "outline" }],
         },
         {
           type: "split",
@@ -276,7 +284,7 @@ window.SITE_CONTENT = {
           html: `<p>I also offer a laser cutting and engraving service on an industrial laser cutter with a 120 × 85 cm cutting area.
             With a background in graphic design, I can create a logo for you or take an existing one and separate it into layers
             for a multi-layered wooden piece, engrave photographs, and make bespoke names and pieces for special occasions.</p>`,
-          buttons: [{ label: "Get a quote", href: "/contact", style: "outline" }],
+          buttons: [{ label: "Laser cutting & engraving", href: "https://parabolicarts.uk/laser-cutting-engraving", style: "outline" }],
         },
         {
           type: "text",
@@ -858,6 +866,18 @@ window.SITE_CONTENT = {
           ],
         },
       ],
+    },
+
+    "lasercut-art/wedding-archway": {
+      title: "Wedding Archway",
+      project: { order: 2, types: ["Lasercut", "Commissions", "Light Art"], year: 2019, image: "assets/archway/wedding-archway-bride-groom-olly-balsom.jpg", summary: "A 9ft illuminated archway with 13 unique mandalas, designed to travel to weddings anywhere in the world.",
+        href: "https://parabolicarts.uk/geometric-archway", ...OTHER_SITE },
+    },
+
+    "lasercut-art/room-divider": {
+      title: "Room Divider",
+      project: { order: 3, types: ["Lasercut", "Commissions"], year: 2023, image: "assets/room-divider/laser-cut-room-divider-patterned-shadows.jpg", summary: "A bespoke room divider for a client’s home, combining the aesthetics of Islamic patterns and Christian church windows in three layers of laser cut wood.",
+        href: "https://parabolicarts.uk/architectural-room-divider-installation", ...OTHER_SITE },
     },
 
     "sculptural-work": {
