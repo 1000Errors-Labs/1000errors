@@ -32,7 +32,7 @@
 //               Its card links there instead, and its address here just forwards visitors on. siteNote: a line
 //               under the card explaining the other site, e.g.
 //                 "wedding-archway": { title: "Wedding Archway",
-//                   project: { types: [ … ], summary: "…", image: "assets/…", href: "https://…", site: "Parabolic Arts" } }
+//                   project: { types: [ … ], summary: "…", image: "assets/…", href: "https://…", site: "Other Site" } }
 //   posts       title, text, filters, columns, limit, exclude
 //               Blog posts: every page that has a `post` field, newest first, e.g.
 //                 "blog/new-website": { title: "A new website",

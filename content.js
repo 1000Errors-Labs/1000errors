@@ -2,7 +2,7 @@
 // Link to a page with href: "/page-name". Pages are added to the header menu in site.config.js.
 
 const vimeo = (id, hash = "2c2c9dc369") => `https://player.vimeo.com/video/${id}?h=${hash}`;
-// Videos brought over from the old Parabolic Arts portfolio, embedded without a private-link hash.
+// Videos embedded without a private-link hash.
 // If one shows "video not available", copy its embed link from Vimeo (Share → Embed) and use vimeo(id, "hash").
 const vimeoPlain = (id, hash) => `https://player.vimeo.com/video/${id}${hash ? `?h=${hash}` : ""}`;
 // Videos moved to YouTube (the embed uses youtube-nocookie.com).
@@ -18,11 +18,6 @@ const BESPOKE_VISUALS = {
   html: `<p>As well as VJ packs, I create bespoke visual shows, projection mapping and stage designs for festivals, clubs
     and artists, including custom visual shows for Shpongle. Based in Bristol, UK, and available worldwide.</p>
     <p><a href="/commissions">Commissions and hire →</a></p>`,
-};
-// Wedding décor and interior work lives on my sister site. Its project cards here link there and explain where they go.
-const PARABOLIC = {
-  site: "Parabolic Arts",
-  siteNote: "Parabolic Arts is my sister studio for wedding décor and bespoke interior installations for businesses.",
 };
 const FORMATS = "Includes DXV3, HAP and QuickTime versions of all videos";
 
@@ -195,9 +190,7 @@ window.SITE_CONTENT = {
             <p>Festival work has included Boom, Ozora and Shambala. Many pieces are designed in custom-built software and made to pack
             down into flight cases, so they can travel to festivals, clubs and venues anywhere in the world.</p>
             <p>Along the way the work has also covered 3D animation, virtual reality and a range of printed clothing and
-            laser-engraved leather goods.</p>
-            <p>Wedding décor and bespoke interior installations for businesses now have their own home at my sister studio,
-            <a href="https://parabolicarts.uk" target="_blank" rel="noopener">Parabolic Arts</a>.</p>`,
+            laser-engraved leather goods.</p>`,
           buttons: [{ label: "Commissions & hire", href: "/commissions" }, { label: "Get in touch", href: "/contact", style: "outline" }],
         },
       ],
@@ -210,11 +203,6 @@ window.SITE_CONTENT = {
           type: "contact",
           title: "Contact",
           text: "Get in touch about commissions, hiring an installation for your festival or event, visuals and animation work, or just to say hi! Based in Bristol, UK, and available worldwide.",
-        },
-        {
-          type: "text",
-          html: `<p>Planning a wedding, or a bespoke installation for a hotel, restaurant or office? Visit my sister studio,
-            <a href="https://parabolicarts.uk" target="_blank" rel="noopener">Parabolic Arts →</a></p>`,
         },
       ],
     },
@@ -244,10 +232,9 @@ window.SITE_CONTENT = {
           items: [
             { title: "Club & venue installations", text: "Bespoke LED light installations and illuminated sculptures for clubs, bars and venues", href: "/lasercut-art", image: "assets/lasercut/olly-balsom-hexstatic-illuminated-wall-art.jpg", imageAlt: "Illuminated laser cut hexagon wall art" },
             { title: "Festival & stage design", text: "Festival installations, stage design and DJ booth decor", href: "/light-installations", image: "assets/flower-garden/colour-changing-led-flower-mandalas.jpg", imageAlt: "Colour-changing LED flower mandalas at a festival" },
-            { title: "Wall art & room dividers", text: "Laser cut sacred geometry wall art, room dividers and lighting for homes and businesses", href: "https://parabolicarts.uk/architectural-room-divider-installation", image: "assets/room-divider/room-divider-stained-glass-colours.jpg", imageAlt: "Laser cut room divider with stained glass colours" },
-            { title: "Wedding archways & event decor", text: "Through my sister studio Parabolic Arts", href: "https://parabolicarts.uk/geometric-archway", image: "assets/archway/illuminated-wedding-archway-candles.jpg", imageAlt: "Illuminated laser cut wedding archway with candles" },
+            { title: "Wall art & room dividers", text: "Laser cut sacred geometry wall art, room dividers and lighting for homes and businesses", href: "/contact", image: "assets/room-divider/room-divider-stained-glass-colours.jpg", imageAlt: "Laser cut room divider with stained glass colours" },
             { title: "Visuals & projection mapping", text: "Bespoke visual shows, VJ content and projection mapping", href: "/projects?type=projection-mapping", image: "assets/projects/shpongletron-dj-booth-visuals.jpg", imageAlt: "Projection mapped visuals on the Shpongletron DJ booth" },
-            { title: "Laser cutting & engraving", text: "Layered wooden logos and signs, photo engraving, names and personalised pieces", href: "https://parabolicarts.uk/laser-cutting-engraving", image: "assets/lasercut/laser-cutter-cutting-plywood-spiral-pieces-tile.jpg", imageAlt: "Industrial laser cutter cutting spiral pieces from a sheet of plywood" },
+            { title: "Laser cutting & engraving", text: "Layered wooden logos and signs, photo engraving, names and personalised pieces", href: "/contact", image: "assets/lasercut/laser-cutter-cutting-plywood-spiral-pieces-tile.jpg", imageAlt: "Industrial laser cutter cutting spiral pieces from a sheet of plywood" },
           ],
         },
         {
@@ -269,7 +256,6 @@ window.SITE_CONTENT = {
           html: `<p>Pieces are designed from the start to pack down into flight cases, so they can be shipped or flown to festivals
             and venues anywhere in the world and assembled on site.</p>
             <p>My 9ft wedding archway packed into a single suitcase and was checked in as luggage on a plane.</p>`,
-          buttons: [{ label: "See the archway", href: "https://parabolicarts.uk/geometric-archway", style: "outline" }],
         },
         {
           type: "split",
@@ -290,12 +276,7 @@ window.SITE_CONTENT = {
           html: `<p>I also offer a laser cutting and engraving service on an industrial laser cutter with a 120 × 85 cm cutting area.
             With a background in graphic design, I can create a logo for you or take an existing one and separate it into layers
             for a multi-layered wooden piece, engrave photographs, and make bespoke names and pieces for special occasions.</p>`,
-          buttons: [{ label: "Laser cutting & engraving", href: "https://parabolicarts.uk/laser-cutting-engraving", style: "outline" }],
-        },
-        {
-          type: "text",
-          html: `<p>Planning a wedding, or a bespoke installation for a hotel, restaurant or office? That work lives at my sister studio,
-            <a href="https://parabolicarts.uk" target="_blank" rel="noopener">Parabolic Arts →</a></p>`,
+          buttons: [{ label: "Get a quote", href: "/contact", style: "outline" }],
         },
         {
           type: "text",
@@ -331,51 +312,6 @@ window.SITE_CONTENT = {
       ],
     },
 
-    "blog/parabolic-arts": {
-      title: "Parabolic Arts: a sister studio for weddings and interiors",
-      post: {
-        date: "2026-10-04",
-        tags: ["News"],
-        summary: "Wedding décor and bespoke interior installations for businesses now have their own home at Parabolic Arts.",
-        image: "assets/blog/parabolic-arts/parabolic-arts-card.jpg",
-      },
-      description: "Wedding décor and bespoke interior installations for businesses now have their own website, my sister studio Parabolic Arts.",
-      blocks: [
-        {
-          type: "text",
-          html: `<p>1000 Errors covers a lot of ground: LED installations for clubs and festivals, VJ packs, projection mapping,
-            printed clothing, design tools and whatever experiment I'm in the middle of. That's how I like to work, but it
-            isn't always the easiest place to land if you're planning a wedding or fitting out a restaurant.</p>
-            <p>So the wedding and interior side of my work now has its own website: <a href="https://parabolicarts.uk" target="_blank" rel="noopener">Parabolic Arts</a>.</p>`,
-        },
-        {
-          type: "split",
-          image: "assets/blog/parabolic-arts/parabolic-arts-home-page.jpg",
-          imageAlt: "The Parabolic Arts home page, with a close-up of a layered laser cut mandala",
-          html: `<p>Parabolic Arts is for wedding décor and interior installations for homes and businesses: archways, room
-            dividers, wall pieces and bespoke installations for hotels, restaurants, offices and private homes.</p>
-            <p>It's the same laser cut sacred geometry, made in the same Bristol workshop, presented for planners, venues
-            and interior designers.</p>`,
-        },
-        {
-          type: "split",
-          reverse: true,
-          image: "assets/blog/parabolic-arts/parabolic-arts-wedding-decor-and-interior-installations.jpg",
-          imageAlt: "The Parabolic Arts home page sections for wedding décor and interior installations, showing the illuminated archway and the room divider",
-          html: `<p>The wedding archway and the room divider now live there, each with a case study covering the brief, the
-            design and how it was made.</p>
-            <p>If you click either of them on the Projects page here, you'll be sent over to Parabolic Arts.</p>`,
-        },
-        {
-          type: "text",
-          html: `<p>Nothing changes here. Festival and club installations, stage design, visuals, VJ packs, the shop and the
-            blog all stay on 1000 Errors.</p>
-            <p>If you're planning a wedding, or want a piece for your home or business, head to Parabolic Arts. For
-            anything else, get in touch here as usual.</p>`,
-        },
-        { type: "buttons", items: [{ label: "Visit Parabolic Arts", href: "https://parabolicarts.uk" }, { label: "Commissions & hire", href: "/commissions", style: "outline" }] },
-      ],
-    },
 
     "blog/eurorack-case-designer": {
       title: "A parametric Eurorack case designer",
@@ -922,19 +858,6 @@ window.SITE_CONTENT = {
           ],
         },
       ],
-    },
-
-    // Wedding and interior work lives on the sister site, Parabolic Arts. The cards still show here but link there.
-    "lasercut-art/wedding-archway": {
-      title: "Wedding Archway",
-      project: { order: 2, types: ["Lasercut", "Commissions", "Light Art"], year: 2019, image: "assets/archway/wedding-archway-bride-groom-olly-balsom.jpg", summary: "A 9ft illuminated archway with 13 unique mandalas, designed to travel to weddings anywhere in the world.",
-        href: "https://parabolicarts.uk/geometric-archway", ...PARABOLIC },
-    },
-
-    "lasercut-art/room-divider": {
-      title: "Room Divider",
-      project: { order: 3, types: ["Lasercut", "Commissions"], year: 2023, image: "assets/room-divider/laser-cut-room-divider-patterned-shadows.jpg", summary: "A bespoke room divider for a client’s home, combining the aesthetics of Islamic patterns and Christian church windows in three layers of laser cut wood.",
-        href: "https://parabolicarts.uk/architectural-room-divider-installation", ...PARABOLIC },
     },
 
     "sculptural-work": {

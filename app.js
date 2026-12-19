@@ -787,7 +787,7 @@
 
   // Follow links inside the site without reloading the page.
   function initLinks() {
-    // Analytics event for links to other websites, e.g. "Link to parabolicarts.uk" with the page it was clicked on.
+    // Analytics event for links to other websites, e.g. "Link to example.com" with the page it was clicked on.
     // Skips "Buy now" (tracked separately) and cards that only open a "this is on another site" pop-up.
     document.addEventListener("click", e => {
       const a = e.target.closest("a[href]");

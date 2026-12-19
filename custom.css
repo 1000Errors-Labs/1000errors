@@ -92,7 +92,7 @@ body { overflow-x: clip; } /* edge-to-edge sections use 100vw, which on Windows 
   .split-text h2 { font-size: 26px; }
 }
 
-/* "Full project on Parabolic Arts" popup (styled in the design lab: _lab/sister-card.html). */
+/* Popup shown before a project card sends you to another website. */
 .popup-backdrop:has(.popup-sister) { background: transparent; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .popup-sister { max-width: 500px; background: #1a1a1a; color: #f2f2f2; border-color: #2a2a31; border-radius: 10px; }
 .popup-sister p.muted { color: #9a9aa3; }
