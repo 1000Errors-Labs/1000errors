@@ -6,6 +6,15 @@
   <description>Light Installations by 1000 Errors.</description>
   <atom:link href="https://1000errors.uk/pinterest/light-installations.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title>Projection Mapped Face Sculpture for Festival Stages</title>
+    <link>https://1000errors.uk/sculptural-work/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=light-installations&amp;utm_content=face-sculpture-chicken-wire-frame-r1</link>
+    <description>On the full size version, chicken wire bridged the gaps between the wood. The build process of two video projection mapped face sculptures, designed, built, animated and mapped for music festival visual shows. By 1000 Errors, Bristol UK. Commissions and hire worldwide.</description>
+    <guid isPermaLink="false">face-sculpture-chicken-wire-frame-r1</guid>
+    <pubDate>Thu, 24 Dec 2026 13:10:56 GMT</pubDate>
+    <enclosure url="https://1000errors.uk/pinterest/img/face-sculpture-chicken-wire-frame.jpg" length="146655" type="image/jpeg" />
+    <media:content url="https://1000errors.uk/pinterest/img/face-sculpture-chicken-wire-frame.jpg" medium="image" type="image/jpeg" />
+  </item>
+  <item>
     <title>Temple Architectural Design</title>
     <link>https://1000errors.uk/architectural-design/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=light-installations&amp;utm_content=temple-entrance-walkthrough-r1</link>
     <description>A commissioned temple design, modelled in Maya and explored as a walkable real-time VR simulation in Unreal Engine. By 1000 Errors, Bristol UK. Commissions and hire worldwide.</description>
@@ -49,15 +58,6 @@
     <pubDate>Fri, 18 Dec 2026 11:56:29 GMT</pubDate>
     <enclosure url="https://1000errors.uk/pinterest/img/colour-changing-led-flower-mandalas.jpg" length="247260" type="image/jpeg" />
     <media:content url="https://1000errors.uk/pinterest/img/colour-changing-led-flower-mandalas.jpg" medium="image" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Temple Architectural Design</title>
-    <link>https://1000errors.uk/architectural-design/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=light-installations&amp;utm_content=temple-jaguar-entrance-side-r1</link>
-    <description>Side view of the jaguar head entrance. A commissioned temple design, modelled in Maya and explored as a walkable real-time VR simulation in Unreal Engine. By 1000 Errors, Bristol UK. Commissions and hire worldwide.</description>
-    <guid isPermaLink="false">temple-jaguar-entrance-side-r1</guid>
-    <pubDate>Sun, 13 Dec 2026 20:51:27 GMT</pubDate>
-    <enclosure url="https://1000errors.uk/pinterest/img/temple-jaguar-entrance-side.jpg" length="94852" type="image/jpeg" />
-    <media:content url="https://1000errors.uk/pinterest/img/temple-jaguar-entrance-side.jpg" medium="image" type="image/jpeg" />
   </item>
 </channel>
 </rss>
