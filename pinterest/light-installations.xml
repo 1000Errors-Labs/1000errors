@@ -6,6 +6,15 @@
   <description>Light Installations by 1000 Errors.</description>
   <atom:link href="https://1000errors.uk/pinterest/light-installations.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title>Projection Mapped Face Sculpture for Festival Stages</title>
+    <link>https://1000errors.uk/sculptural-work/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=light-installations&amp;utm_content=face-sculpture-papier-mache-layer-r1</link>
+    <description>A layer of papier-mâché was then built up over the chicken wire. The build process of two video projection mapped face sculptures, designed, built, animated and mapped for music festival visual shows. By 1000 Errors, Bristol UK. Commissions and hire worldwide.</description>
+    <guid isPermaLink="false">face-sculpture-papier-mache-layer-r1</guid>
+    <pubDate>Sat, 26 Dec 2026 12:22:28 GMT</pubDate>
+    <enclosure url="https://1000errors.uk/pinterest/img/face-sculpture-papier-mache-layer.jpg" length="72148" type="image/jpeg" />
+    <media:content url="https://1000errors.uk/pinterest/img/face-sculpture-papier-mache-layer.jpg" medium="image" type="image/jpeg" />
+  </item>
+  <item>
     <title>Temple Architectural Design</title>
     <link>https://1000errors.uk/architectural-design/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=light-installations&amp;utm_content=temple-inner-archway-r1</link>
     <description>The inner archway and patterned floor. A commissioned temple design, modelled in Maya and explored as a walkable real-time VR simulation in Unreal Engine. By 1000 Errors, Bristol UK. Commissions and hire worldwide.</description>
@@ -49,15 +58,6 @@
     <pubDate>Sun, 20 Dec 2026 11:35:17 GMT</pubDate>
     <enclosure url="https://1000errors.uk/pinterest/img/temple-jaguar-mouth.jpg" length="100776" type="image/jpeg" />
     <media:content url="https://1000errors.uk/pinterest/img/temple-jaguar-mouth.jpg" medium="image" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Projection Mapped Face Sculpture for Festival Stages</title>
-    <link>https://1000errors.uk/sculptural-work/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=light-installations&amp;utm_content=face-sculpture-miniature-test-projection-r1</link>
-    <description>An early test projection on the miniature scale model, making sure everything worked well. The build process of two video projection mapped face sculptures, designed, built, animated and mapped for music festival visual shows. By 1000 Errors, Bristol UK. Commissions and hire worldwide.</description>
-    <guid isPermaLink="false">face-sculpture-miniature-test-projection-r1</guid>
-    <pubDate>Sat, 19 Dec 2026 11:26:44 GMT</pubDate>
-    <enclosure url="https://1000errors.uk/pinterest/img/face-sculpture-miniature-test-projection.jpg" length="73351" type="image/jpeg" />
-    <media:content url="https://1000errors.uk/pinterest/img/face-sculpture-miniature-test-projection.jpg" medium="image" type="image/jpeg" />
   </item>
 </channel>
 </rss>
