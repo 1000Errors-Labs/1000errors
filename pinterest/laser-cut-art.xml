@@ -6,6 +6,15 @@
   <description>Laser Cut Art &amp; Light Sculptures by 1000 Errors.</description>
   <atom:link href="https://1000errors.uk/pinterest/laser-cut-art.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title>Layered Laser Cut Beetle Art</title>
+    <link>https://1000errors.uk/blog/layered-beetles/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=beetle-raised-layers-3d-preview-r1</link>
+    <description>Building an app to add three-dimensional depth to beetle paintings with stacked, laser cut layers of card. Designed and made by 1000 Errors in Bristol, UK.</description>
+    <guid isPermaLink="false">beetle-raised-layers-3d-preview-r1</guid>
+    <pubDate>Tue, 29 Dec 2026 14:29:03 GMT</pubDate>
+    <enclosure url="https://1000errors.uk/pinterest/img/beetle-raised-layers-3d-preview.jpg" length="96972" type="image/jpeg" />
+    <media:content url="https://1000errors.uk/pinterest/img/beetle-raised-layers-3d-preview.jpg" medium="image" type="image/jpeg" />
+  </item>
+  <item>
     <title>Sacred Geometry Laser Cut Light Art</title>
     <link>https://1000errors.uk/lasercut-art/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=hexagonal-wall-art-led-detail-r1</link>
     <description>Close-up of layered hexagonal laser cut wall art lit with warm LEDs. Sacred geometry light art, laser cut from layered wood and illuminated with LEDs. Designed and made by 1000 Errors in Bristol, UK.</description>
@@ -49,15 +58,6 @@
     <pubDate>Wed, 23 Dec 2026 13:02:32 GMT</pubDate>
     <enclosure url="https://1000errors.uk/pinterest/img/sacred-geometry-xmas-tree-ornament-set-1.jpg" length="177318" type="image/jpeg" />
     <media:content url="https://1000errors.uk/pinterest/img/sacred-geometry-xmas-tree-ornament-set-1.jpg" medium="image" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Quintessence LED Light Sculpture, 5-Layer Wood Mandala</title>
-    <link>https://1000errors.uk/p/quintessence-light-sculpture/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=laser-cut-art&amp;utm_content=quintessence-light-sculpture-4-r1</link>
-    <description>Quintessence laser cut wooden mandala light sculpture glowing purple. Five-fold sacred geometry light sculpture in 5 layers of laser cut wood, with colour-changing LEDs and a stand. Numbered first run. Made in Bristol, UK. Designed and made by 1000 Errors in Bristol, UK.</description>
-    <guid isPermaLink="false">quintessence-light-sculpture-4-r1</guid>
-    <pubDate>Tue, 22 Dec 2026 13:25:57 GMT</pubDate>
-    <enclosure url="https://1000errors.uk/pinterest/img/quintessence-light-sculpture-4.jpg" length="187839" type="image/jpeg" />
-    <media:content url="https://1000errors.uk/pinterest/img/quintessence-light-sculpture-4.jpg" medium="image" type="image/jpeg" />
   </item>
 </channel>
 </rss>
